@@ -1,3 +1,4 @@
+
 <div align="center">
 
 # Matheus Anjos
@@ -69,12 +70,15 @@ Projeto Full Stack desenvolvido para a apresentação e comercialização de per
 
 ### 📊 Auto Analytics — Análise de Preços de Veículos
 
-Projeto de Data Science voltado à análise de fatores que influenciam os preços de veículos com base em dados da Tabela FIPE.
+Projeto de Data Science voltado à análise dos fatores associados aos preços de veículos com base em dados da Tabela FIPE.
 
-**Tecnologias:** Python, Pandas, NumPy, Matplotlib e Jupyter Notebook.
+**Tecnologias:** Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook, Dash, Plotly e PyArrow.
 
 <a href="https://github.com/anjoscode/auto-analytics-data-science">
   <img src="https://img.shields.io/badge/Reposit%C3%B3rio-181717?style=flat-square&logo=github&logoColor=white" alt="Repositório Auto Analytics" />
+</a>
+<a href="https://auto-analytics-data-science.vercel.app">
+  <img src="https://img.shields.io/badge/Demonstra%C3%A7%C3%A3o-0284C7?style=flat-square&logo=vercel&logoColor=white" alt="Demonstração do Auto Analytics" />
 </a>
 
 ---

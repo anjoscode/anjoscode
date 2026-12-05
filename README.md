@@ -104,6 +104,20 @@ Projeto de Data Science voltado à análise de fatores que influenciam os preço
 
 ---
 
+## 🎮 Minhas contribuições
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anjoscode/anjoscode/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anjoscode/anjoscode/output/pacman-contribution-graph.svg" />
+  <img width="100%" src="https://raw.githubusercontent.com/anjoscode/anjoscode/output/pacman-contribution-graph.svg" alt="Animação Pac-Man das contribuições do GitHub" />
+</picture>
+
+</div>
+
+---
+
 <div align="center">
 
 <sub>Em constante evolução.</sub>

@@ -34,11 +34,11 @@ Tenho interesse em **desenvolvimento Full Stack**, **análise de dados** e na cr
 
 ### Desenvolvimento
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,vite,nodejs,express,python,mysql&perline=9" alt="Tecnologias de desenvolvimento" />
+<img src="https://skillicons.dev/icons?i=html,css,js,react,vite,nodejs,express,python,mysql&perline=9" alt="HTML, CSS, JavaScript, React, Vite, Node.js, Express, Python e MySQL" />
 
 ### Ferramentas
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,githubactions" alt="Ferramentas de desenvolvimento" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,githubactions" alt="Git, GitHub, VS Code, Vercel e GitHub Actions" />
 
 ### Data Science
 
@@ -54,17 +54,17 @@ Tenho interesse em **desenvolvimento Full Stack**, **análise de dados** e na cr
 
 ## ✨ Projetos em destaque
 
-### 🌿 FRANCISCO — Catálogo Digital
+### 🌿 Catálogo Digital do Francisco
 
 Projeto Full Stack desenvolvido para a apresentação e comercialização de perfumes e produtos de bem-estar.
 
 **Tecnologias:** React, Node.js, Express e MySQL.
 
 <a href="https://github.com/anjoscode/francisco-catalogo-digital">
-  <img src="https://img.shields.io/badge/Reposit%C3%B3rio-181717?style=flat-square&logo=github&logoColor=white" alt="Repositório FRANCISCO" />
+  <img src="https://img.shields.io/badge/Reposit%C3%B3rio-181717?style=flat-square&logo=github&logoColor=white" alt="Repositório do Catálogo Digital do Francisco" />
 </a>
 <a href="https://francisco-catalogo-digital.vercel.app">
-  <img src="https://img.shields.io/badge/Demonstra%C3%A7%C3%A3o-0284C7?style=flat-square&logo=vercel&logoColor=white" alt="Demonstração" />
+  <img src="https://img.shields.io/badge/Demonstra%C3%A7%C3%A3o-0284C7?style=flat-square&logo=vercel&logoColor=white" alt="Demonstração do catálogo digital" />
 </a>
 
 ### 📊 Auto Analytics — Análise de Preços de Veículos

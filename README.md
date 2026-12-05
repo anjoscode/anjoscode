@@ -16,7 +16,7 @@
 
 ## 👋 Sobre mim
 
-Sou estudante de **Desenvolvimento de Sistemas** e também curso **Programação em Python para Data Science**.
+Sou estudante do curso **técnico em Desenvolvimento de Sistemas** e também curso **Programação em Python para Data Science** no SENAI.
 
 Tenho interesse em **desenvolvimento Full Stack**, **análise de dados** e na criação de projetos que me ajudem a evoluir na prática.
 

@@ -1,88 +1,124 @@
- <div align="center">
+<div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080F20,50:174589,100:0891B2&height=220&section=header&text=Matheus%20Anjos&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Desenvolvedor%20em%20forma%C3%A7%C3%A3o&descSize=18&descAlignY=58"/>
+# M A T H E U S &nbsp; A N J O S
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Desenvolvimento+de+Sistemas;Python+%26+Data+Science;Transformando+conhecimento+em+projetos" alt="Apresentação animada"/>
+`DESENVOLVIMENTO DE SISTEMAS` &nbsp; / &nbsp; `DATA SCIENCE`
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=1200&color=38BDF8&center=true&vCenter=true&width=650&lines=%24+whoami;Desenvolvedor+em+forma%C3%A7%C3%A3o;Python+%26+Data+Science;Aprendendo.+Construindo.+Evoluindo." alt="Apresentação animada"/>
 
 <a href="https://www.linkedin.com/in/matheus-anjos-616978397/">
-<img src="https://img.shields.io/badge/LinkedIn-Matheus%20Anjos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=38BDF8"/>
 </a>
 
 </div>
 
 ---
 
-## Sobre mim
+## 01 / Sobre mim
 
-Sou estudante de Desenvolvimento de Sistemas e Python para Data Science, com interesse em desenvolvimento Full Stack, análise de dados e tecnologia.
+Sou estudante de Desenvolvimento de Sistemas, com interesse em desenvolvimento Full Stack, análise de dados e tecnologia.
 
-Busco aprimorar meus conhecimentos por meio de projetos práticos, desenvolvendo soluções e aprendendo continuamente.
+Busco aprimorar meus conhecimentos por meio de projetos práticos, explorando novas tecnologias e desenvolvendo soluções para problemas reais.
 
-## Formação acadêmica
+### Formação acadêmica
 
-**E.E. Prefeito Antônio Prátici**
+| Instituição | Curso | Situação |
+| :--- | :--- | :--- |
+| **E.E. Prefeito Antônio Prátici** | Técnico em Desenvolvimento de Sistemas integrado ao Ensino Médio | Cursando |
+| **SENAI Celso Charuri — Guarulhos (Dutra)** | Programação em Python para Data Science | Cursando |
 
-- Técnico em Desenvolvimento de Sistemas integrado ao Ensino Médio — Cursando.
+## 02 / Tecnologias que estudo
 
-**SENAI Celso Charuri — Guarulhos (Dutra)**
-
-- Programação em Python para Data Science — Cursando.
-
-## Tecnologias que estudo
-
-### Front-end
-
+<table>
+<tr>
+<td><b>Front-end</b></td>
+<td>
 <img src="https://skillicons.dev/icons?i=html,css,js,react,vite"/>
-
-### Back-end e banco de dados
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,python,mysql"/>
-
-### Data Science
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-
-### Ferramentas e versionamento
-
+</td>
+</tr>
+<tr>
+<td><b>Back-end</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=nodejs,express,python"/>
+</td>
+</tr>
+<tr>
+<td><b>Banco de dados</b></td>
+<td>
+<img src="https://skillicons.dev/icons?i=mysql"/>
+</td>
+</tr>
+<tr>
+<td><b>Data Science</b></td>
+<td>
+<img src="https://img.shields.io/badge/Pandas-0D1117?style=flat-square&logo=pandas&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/NumPy-0D1117?style=flat-square&logo=numpy&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/Matplotlib-0D1117?style=flat-square"/>
+<img src="https://img.shields.io/badge/Seaborn-0D1117?style=flat-square"/>
+<img src="https://img.shields.io/badge/Jupyter-0D1117?style=flat-square&logo=jupyter&logoColor=38BDF8"/>
+</td>
+</tr>
+<tr>
+<td><b>Ferramentas</b></td>
+<td>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,githubactions"/>
+</td>
+</tr>
+</table>
 
-## Projetos em destaque
+## 03 / Projetos selecionados
 
-### FRANCISCO — Catálogo Digital
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Aplicação web Full Stack para comercialização de perfumes e produtos de bem-estar, com catálogo, pesquisa, carrinho, integração com WhatsApp e painel administrativo.
+`01 — FULL STACK`
 
-**Tecnologias:** React, Node.js, Express e MySQL.
+### FRANCISCO
 
-[![Repositório](https://img.shields.io/badge/Reposit%C3%B3rio-181717?style=flat-square&logo=github)](https://github.com/anjoscode/francisco-catalogo-digital)
-[![Demonstração](https://img.shields.io/badge/Demonstra%C3%A7%C3%A3o-0284C7?style=flat-square&logo=vercel)](https://francisco-catalogo-digital.vercel.app)
+Catálogo digital de perfumes e produtos de bem-estar, com pesquisa, carrinho, integração com WhatsApp e painel administrativo.
 
-### Auto Analytics — Análise de Preços de Veículos
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,mysql"/>
 
-Projeto de Data Science voltado à análise dos fatores associados aos preços dos veículos, utilizando dados históricos da Tabela FIPE.
+[Repositório ↗](https://github.com/anjoscode/francisco-catalogo-digital) · [Demonstração ↗](https://francisco-catalogo-digital.vercel.app)
 
-**Tecnologias:** Python, Pandas, NumPy, Matplotlib e Jupyter Notebook.
+</td>
+<td width="50%" valign="top">
 
-[![Repositório](https://img.shields.io/badge/Reposit%C3%B3rio-181717?style=flat-square&logo=github)](https://github.com/anjoscode/auto-analytics-data-science)
+`02 — DATA SCIENCE`
 
-## Estatísticas do GitHub
+### Auto Analytics
+
+Análise dos fatores associados aos preços dos veículos no mercado brasileiro, utilizando dados históricos da Tabela FIPE.
+
+**Python · Pandas · NumPy · Matplotlib**
+
+[Repositório ↗](https://github.com/anjoscode/auto-analytics-data-science)
+
+</td>
+</tr>
+</table>
+
+## 04 / GitHub Analytics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=anjoscode&show_icons=true&theme=github_dark&hide_border=true&title_color=38BDF8&icon_color=22D3EE"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=anjoscode&show_icons=true&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9&icon_color=22D3EE&rank_icon=github" alt="Estatísticas do GitHub"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anjoscode&layout=compact&theme=github_dark&hide_border=true&title_color=38BDF8"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anjoscode&layout=compact&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" alt="Linguagens mais utilizadas"/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=anjoscode&theme=github-dark-blue&hide_border=true"/>
+<img width="70%" src="https://streak-stats.demolab.com?user=anjoscode&hide_border=true&background=0D1117&ring=38BDF8&fire=22D3EE&currStreakLabel=38BDF8&sideLabels=C9D1D9&dates=8B949E&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="Sequência de contribuições"/>
 
 </div>
 
+---
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:174589,100:080F20&height=110&section=footer"/>
+<sub>A N J O S C O D E &nbsp; / &nbsp; 2 0 2 6</sub>
+
+<br/>
+
+<img src="https://img.shields.io/badge/STATUS-EM%20CONSTANTE%20EVOLU%C3%87%C3%83O-0D1117?style=flat-square&labelColor=0D1117&color=0284C7"/>
 
 </div>

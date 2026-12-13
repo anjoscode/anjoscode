@@ -24,7 +24,7 @@ Tenho interesse em **desenvolvimento Full Stack**, **análise de dados** e na cr
 ## 🎓 Formação
 
 - **E.E. Prefeito Antônio Prátici**  
-  Técnico em Desenvolvimento de Sistemas integrado ao Ensino Médio — **Cursando**
+  Técnico em Desenvolvimento de Sistemas integrado ao Ensino Médio
 
 - **SENAI Celso Charuri — Guarulhos (Dutra)**  
   Programação em Python para Data Science

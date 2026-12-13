@@ -27,7 +27,7 @@ Tenho interesse em **desenvolvimento Full Stack**, **análise de dados** e na cr
   Técnico em Desenvolvimento de Sistemas integrado ao Ensino Médio — **Cursando**
 
 - **SENAI Celso Charuri — Guarulhos (Dutra)**  
-  Programação em Python para Data Science — **Cursando**
+  Programação em Python para Data Science
 
 ---
 
